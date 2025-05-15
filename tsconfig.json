@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true, // Allow JavaScript files
+    "skipLibCheck": true, // Skip type checking of declaration files
+    "strict": false, // No strict type-checking
+    "noEmit": true, // Don't emit any output (we're not using TypeScript)
+    "incremental": true, // Use incremental compilation
+    "module": "esnext", // Use ES Modules
+    "esModuleInterop": true, // Enable interoperability between CommonJS and ES Modules
+    "moduleResolution": "node", // Use Node.js module resolution strategy
+    "resolveJsonModule": true, // Allow importing JSON files
+    "isolatedModules": true, // Ensure each file can be safely transpiled independently
+    "jsx": "preserve", // Keep JSX syntax (important for React)
+    "baseUrl": ".", // Base URL for module resolution
+    "paths": {
+      "@/*": [
+        "./*"
+      ] // Path alias for your project
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "**/*.js", // Include Next.js types
+    "**/*.jsx", // Include JavaScript files
+    "next-env.d.ts" // Include JSX files
+    ,
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules" // Exclude node_modules
+  ]
+}
